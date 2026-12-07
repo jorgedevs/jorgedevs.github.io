@@ -275,8 +275,126 @@ body.dark .social-icons a:hover {
   color: #1f6feb;
 }
 
+/* Privacy policy page */
+.policy .policy-intro > div:first-child {
+  flex: 2;
+}
+
+.policy .policy-intro > div:last-child {
+  flex: 1;
+}
+
+.policy-fig svg {
+  width: 100%;
+  max-width: 220px;
+  display: block;
+  margin: 0 auto;
+}
+
+.policy section h3 {
+  margin: 8px 0 6px;
+  color: #0074d9;
+}
+
+.policy section p {
+  margin: 0 0 8px;
+  line-height: 1.6;
+}
+
+.policy section ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.policy section li {
+  margin-bottom: 0.5rem;
+}
+
+.policy-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 8px 0;
+  font-size: 0.95em;
+}
+
+.policy-table th,
+.policy-table td {
+  text-align: left;
+  vertical-align: top;
+  padding: 10px 12px 10px 0;
+  border-bottom: 1px solid #d5dcef;
+}
+
+.policy-table th {
+  border-bottom: 2px solid #0074d9;
+}
+
+.policy-table td:first-child {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+body.dark .policy section h3 {
+  color: #58a6ff;
+}
+
+body.dark .policy-table th,
+body.dark .policy-table td {
+  border-bottom-color: #2a3550;
+}
+
+body.dark .policy-table th {
+  border-bottom-color: #58a6ff;
+}
+
 /* Responsive styles */
 @media (max-width: 600px) {
+  .policy .policy-intro > div:first-child,
+  .policy .policy-intro > div:last-child {
+    flex: unset;
+  }
+
+  .policy-fig svg {
+    max-width: 180px;
+  }
+
+  .policy-table thead {
+    display: none;
+  }
+
+  .policy-table tr {
+    display: block;
+    padding: 8px 0;
+    border-bottom: 1px solid #d5dcef;
+  }
+
+  body.dark .policy-table tr {
+    border-bottom-color: #2a3550;
+  }
+
+  .policy-table td {
+    display: block;
+    border: 0;
+    padding: 3px 0;
+    white-space: normal;
+  }
+
+  .policy-table td:first-child {
+    white-space: normal;
+  }
+
+  .policy-table td:first-child::before {
+    content: none;
+  }
+
+  .policy-table td::before {
+    content: attr(data-l);
+    display: block;
+    font-size: 0.85em;
+    opacity: 0.75;
+    font-weight: 400;
+  }
+
   .container {
     margin: 0;
     border-radius: 0;
