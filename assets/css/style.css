@@ -154,12 +154,20 @@ p { margin: 0; }
   border-radius: 16px;
 }
 .app-glyph.round { border-radius: 50%; }
+.app-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+.badge {
+  font-size: 12px; font-weight: 600; line-height: 1; white-space: nowrap;
+  color: var(--accent); background: rgba(88, 166, 255, 0.12);
+  border: 1px solid rgba(88, 166, 255, 0.35); border-radius: 999px; padding: 5px 9px;
+}
 
 /* Home: experience summary */
 .exp-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 16px; }
 .exp-grid .card { background: transparent; }
 .exp-grid strong { display: block; font-size: 18px; }
 .exp-grid span { color: var(--muted); }
+.exp { display: flex; align-items: center; gap: 16px; }
+.exp img { flex: none; width: 48px; height: 48px; border-radius: 12px; object-fit: contain; background: #fff; }
 .exp-more { border-style: dashed; border-color: #2f3c5e; display: flex; align-items: center; font-weight: 600; }
 
 /* Contact */
