@@ -9,87 +9,94 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://jorgedevs.com/experience.html" />
   <meta property="og:image" content="https://jorgedevs.com/assets/img/jorgedevs-profile.jpg" />
+  <meta name="theme-color" content="#0b1226" />
   <title>Jorge Ramirez (jorgedevs) | Experience</title>
   <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/img/favicon.png">
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
-  <link rel="stylesheet" href="assets/css/style.css" />
   <link rel="canonical" href="https://jorgedevs.com/experience.html" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+  <link rel="stylesheet" href="/assets/css/style.css?v=3" />
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="/assets/js/site.js" defer></script>
 </head>
 <body>
-  <div class="container">
-    <header>
-      <h1>Jorge Ramirez</h1>
-      <nav>
-        <a href="/">Home</a>
-        <a href="/portfolio.html">Portfolio</a>
-        <a href="/experience.html" class="active">Experience</a>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/" aria-label="jorgedevs, home">
+        <img src="/assets/img/jorgedevs-logo.svg" width="36" height="36" alt="">
+        <span><span class="br">&lt;</span>jorgedevs<span class="br"> /&gt;</span></span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="/portfolio.html">Work</a>
+        <a href="/experience.html" aria-current="page">Experience</a>
         <a href="/education.html">Education</a>
+        <a class="btn btn-primary" href="/#contact">Get in touch</a>
       </nav>
-      <button id="theme-toggle" aria-label="Toggle light/dark mode">🌙</button>
-    </header>
-    <main>
-      <div class="vertical-stacklayout">
+    </div>
+  </header>
 
-        <div class="title">
-            <h2 class="label-title">Experience</h2>
-            <hr class="title-separator">
-        </div>
+  <main id="main">
+    <section class="wrap page-head">
+      <p class="eyebrow">Experience</p>
+      <h1>10+ years shipping .NET apps</h1>
+      <p class="lead">Mobile, desktop and IoT, from hands-on development to leading teams and growing a developer community.</p>
+    </section>
 
-        <div class="two-columns">
-          <img alt="Workleap logo" src="/assets/img/logo_workleap.jpg" class="company-logo">
-          <div class="job">
+    <section class="wrap page-body">
+      <div class="timeline">
+
+        <article class="card job" data-reveal>
+          <div class="job-logo"><img src="/assets/img/logo_workleap.jpg" width="100" height="100" alt="Workleap logo"></div>
+          <div class="job-body">
             <h2>Software Developer II</h2>
-            <h3><a href="https://www.workleap.com" target="_blank" rel="noopener noreferrer">Workleap</a></h3>
-            <p>📅 Oct 2025 - Present 🌎 Vancouver, BC · <span style="opacity: 0.75;">Remote</span></p>
-            <p>Working on ShareGate Migrate</p>
-            <p class="skill">.NET · C# · XAML · WPF · GIT · REST SERVICES · XML · YML · JSON · SQLITE · FIGMA · UX DESIGN</p>
+            <p class="job-company"><a href="https://www.workleap.com" target="_blank" rel="noopener noreferrer">Workleap</a></p>
+            <p class="job-meta">Oct 2025 – Present · Vancouver, BC · Remote</p>
+            <p>Working on ShareGate Migrate.</p>
+            <ul class="chips" aria-label="Skills"><li>.NET</li><li>C#</li><li>XAML</li><li>WPF</li><li>Git</li><li>REST services</li><li>XML</li><li>YAML</li><li>JSON</li><li>SQLite</li><li>Figma</li><li>UX design</li></ul>
           </div>
-        </div>
+        </article>
 
-        <hr class="project-separator">
-
-        <div class="two-columns">
-          <img alt="Veryon logo" src="/assets/img/logo_veryon.jpg" class="company-logo">
-          <div class="job">
+        <article class="card job" data-reveal>
+          <div class="job-logo"><img src="/assets/img/logo_veryon.jpg" width="100" height="100" loading="lazy" alt="Veryon logo"></div>
+          <div class="job-body">
             <h2>Senior Software Developer</h2>
-            <h3><a href="https://www.veryon.com" target="_blank" rel="noopener noreferrer">Veryon</a></h3>
-            <p>📅 Oct 2024 - Jun 2025 · <span style="opacity: 0.75;">9 mos</span> 🌎 Vancouver, BC · <span style="opacity: 0.75;">Remote</span></p>
-            <p>Led the modernization of aviation software mobile applications from Xamarin to .NET MAUI</p>
+            <p class="job-company"><a href="https://www.veryon.com" target="_blank" rel="noopener noreferrer">Veryon</a></p>
+            <p class="job-meta">Oct 2024 – Jun 2025 · 9 mos · Vancouver, BC · Remote</p>
+            <p>Led the modernization of aviation software mobile applications from Xamarin to .NET MAUI.</p>
             <ul>
               <li>Delivered the first production-ready MAUI release on schedule by Q1 2025, meeting all project milestones across a 6-month timeline.</li>
               <li>Reconstructed application views from scratch, while porting over business logic and models independent of Xamarin, resulting in a 100% functional baseline app within 6 weeks.</li>
             </ul>
-            <p class="skill">.NET · C# · XAML · MAUI · XAMARIN · GIT · REST SERVICES · XML · YML · JSON · SQLITE · FIGMA · UX DESIGN</p>
+            <ul class="chips" aria-label="Skills"><li>.NET</li><li>C#</li><li>XAML</li><li>MAUI</li><li>Xamarin</li><li>Git</li><li>REST services</li><li>XML</li><li>YAML</li><li>JSON</li><li>SQLite</li><li>Figma</li><li>UX design</li></ul>
           </div>
-        </div>
+        </article>
 
-        <hr class="project-separator">
-
-        <div class="two-columns">
-          <img alt="Wilderness Labs logo" src="/assets/img/logo_wildernesslabs.jpg" class="company-logo">
-          <div class="job">
+        <article class="card job" data-reveal>
+          <div class="job-logo"><img src="/assets/img/logo_wildernesslabs.jpg" width="100" height="100" loading="lazy" alt="Wilderness Labs logo"></div>
+          <div class="job-body">
             <h2>Developer Advocate</h2>
-            <h3><a href="https://www.wildernesslabs.co" target="_blank" rel="noopener noreferrer">Wilderness Labs</a></h3>
-            <p>📅 Apr 2023 - Jul 2024 · <span style="opacity: 0.75;">1 yr 4 mos</span> 🌎 Vancouver, BC · <span style="opacity: 0.75;">Remote</span></p>
+            <p class="job-company"><a href="https://www.wildernesslabs.co" target="_blank" rel="noopener noreferrer">Wilderness Labs</a></p>
+            <p class="job-meta">Apr 2023 – Jul 2024 · 1 yr 4 mos · Vancouver, BC · Remote</p>
             <p>Joined in a full-time role, designing engaging IoT solutions for hardware-software integration using .NET.</p>
             <ul>
               <li>Produced videos and live streams showing developers how they can integrate hardware and software using .NET, growing YouTube and Twitch subscribers and followers by over 3x combined.</li>
               <li>Enabled enterprise customers to build their own IoT solutions through extensive documentation and samples, directly contributing to increased adoption and driving new revenue streams.</li>
             </ul>
-            <p class="skill">.NET · C# · XAML · MAUI · AVALONIA · GIT · AZURE · REST · XML · YML · JSON · SQLITE · FIGMA · AFFINITY PHOTO · JEKYLL · DOCFX · GITHUB ACTIONS · STREAMLABS</p>
+            <ul class="chips" aria-label="Skills"><li>.NET</li><li>C#</li><li>XAML</li><li>MAUI</li><li>Avalonia</li><li>Git</li><li>Azure</li><li>REST</li><li>XML</li><li>YAML</li><li>JSON</li><li>SQLite</li><li>Figma</li><li>Affinity Photo</li><li>Jekyll</li><li>DocFX</li><li>GitHub Actions</li><li>Streamlabs</li></ul>
           </div>
-        </div>
+        </article>
 
-        <hr class="project-separator">
-
-        <div class="two-columns">
-          <img alt="Wilderness Labs logo" src="/assets/img/logo_wildernesslabs.jpg" class="company-logo">
-          <div class="job">
+        <article class="card job" data-reveal>
+          <div class="job-logo"><img src="/assets/img/logo_wildernesslabs.jpg" width="100" height="100" loading="lazy" alt="Wilderness Labs logo"></div>
+          <div class="job-body">
             <h2>Developer Advocate (Advisor) *</h2>
-            <h3><a href="https://www.wildernesslabs.co" target="_blank" rel="noopener noreferrer">Wilderness Labs</a></h3>
-            <p>📅 Apr 2018 - Apr 2023 · <span style="opacity: 0.75;">5 yrs</span> 🌎 Vancouver, BC · <span style="opacity: 0.75;">Remote</span></p>
+            <p class="job-company"><a href="https://www.wildernesslabs.co" target="_blank" rel="noopener noreferrer">Wilderness Labs</a></p>
+            <p class="job-meta">Apr 2018 – Apr 2023 · 5 yrs · Vancouver, BC · Remote</p>
             <p>Designed and launched the developer advocacy program and community engagement strategy.</p>
             <ul>
               <li>Owned and led the Meadow Samples repository, creating over 200 hardware projects for the most advanced IoT platform on the market, bridging the gap between software and hardware development.</li>
@@ -97,67 +104,57 @@
               <li>Documented over 200 of the most popular peripherals for the Meadow.Foundation API site with clear Fritzing diagrams and concise code samples, helping the community understand wiring and API usage.</li>
               <li>Authored blog posts and newsletters that demonstrate hardware peripherals and promote new features, attracting over 177,000 blog visits in one year.</li>
             </ul>
-            <p class="skill">.NET · C# · XAML · MAUI · AVALONIA · GIT · AZURE · REST · XML · YML · JSON · SQLITE · FIGMA · AFFINITY PHOTO · JEKYLL · DOCFX · GITHUB ACTIONS · FRITZING · MJML</p>
-            <small>* I was a technical advisor while working at Stack Construction and TRG Mobilearth</small>
+            <ul class="chips" aria-label="Skills"><li>.NET</li><li>C#</li><li>XAML</li><li>MAUI</li><li>Avalonia</li><li>Git</li><li>Azure</li><li>REST</li><li>XML</li><li>YAML</li><li>JSON</li><li>SQLite</li><li>Figma</li><li>Affinity Photo</li><li>Jekyll</li><li>DocFX</li><li>GitHub Actions</li><li>Fritzing</li><li>MJML</li></ul>
+            <p class="job-note">* I was a technical advisor while working at Stack Construction and TRG Mobilearth.</p>
           </div>
-        </div>
+        </article>
 
-        <hr class="project-separator">
-
-        <div class="two-columns">
-          <img alt="Stack Construction logo" src="/assets/img/logo_stack.jpg" class="company-logo">
-          <div class="job">
+        <article class="card job" data-reveal>
+          <div class="job-logo"><img src="/assets/img/logo_stack.jpg" width="100" height="100" loading="lazy" alt="Stack Construction logo"></div>
+          <div class="job-body">
             <h2>Mobile Software Developer</h2>
-            <h3><a href="https://www.stackct.com" target="_blank" rel="noopener noreferrer">Stack Construction</a></h3>
-            <p>📅 Aug 2021 - Apr 2023 · <span style="opacity: 0.75;">1 yr 8 mos</span> 🌎 Vancouver, BC · <span style="opacity: 0.75;">Remote</span></p>
+            <p class="job-company"><a href="https://www.stackct.com" target="_blank" rel="noopener noreferrer">Stack Construction</a></p>
+            <p class="job-meta">Aug 2021 – Apr 2023 · 1 yr 8 mos · Vancouver, BC · Remote</p>
             <p>Worked on a mobile-first construction collaboration platform that lets teams go paperless by uploading blueprints and documents to the cloud, enabling field crews and office staff to view, markup, and update plans in real time.</p>
             <ul>
               <li>Shipped a Daily Reports feature that enables users to log daily events such as progress, site visits, accidents, etc., improving communication and accountability.</li>
               <li>Integrated SmartUse with Pendo, a product adoption platform for monitoring usage, analyzing user behavior, and error detection. The data gathered from thousands of users helped identify areas for improvement and optimize user experience.</li>
             </ul>
-            <p class="skill">.NET · C# · XAML · XAMARIN · ANDROID · IOS · WPF · GIT · AZURE · REST · XML · JSON · SQLITE · FIGMA · ADOBE XD · GITHUB ACTIONS · HTML · CSS · JAVASCRIPT · JIRA</p>
+            <ul class="chips" aria-label="Skills"><li>.NET</li><li>C#</li><li>XAML</li><li>Xamarin</li><li>Android</li><li>iOS</li><li>WPF</li><li>Git</li><li>Azure</li><li>REST</li><li>XML</li><li>JSON</li><li>SQLite</li><li>Figma</li><li>Adobe XD</li><li>GitHub Actions</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Jira</li></ul>
           </div>
-        </div>
+        </article>
 
-        <hr class="project-separator">
-
-        <div class="two-columns">
-          <img alt="TRG Mobilearth logo" src="/assets/img/logo_mobilearth.jpg" class="company-logo">
-          <div class="job">
+        <article class="card job" data-reveal>
+          <div class="job-logo"><img src="/assets/img/logo_mobilearth.jpg" width="100" height="100" loading="lazy" alt="TRG Mobilearth logo"></div>
+          <div class="job-body">
             <h2>Software Developer</h2>
-            <h3><a href="https://www.mobilearth.com" target="_blank" rel="noopener noreferrer">TRG Mobilearth</a></h3>
-            <p>📅 Jul 2016 - Aug 2021 · <span style="opacity: 0.75;">5 yrs 2 mos</span> 🌎 Vancouver, BC · <span style="opacity: 0.75;">Hybrid</span></p>
+            <p class="job-company"><a href="https://www.mobilearth.com" target="_blank" rel="noopener noreferrer">TRG Mobilearth</a></p>
+            <p class="job-meta">Jul 2016 – Aug 2021 · 5 yrs 2 mos · Vancouver, BC · Hybrid</p>
             <p>Contributed on a white-label mobile banking app for small banks and credit unions that serviced over 20 institutions and included more than 25 banking functions/features.</p>
             <ul>
               <li>Designed and implemented a customizable user interface for the mobile banking app, allowing banks to tailor the app's appearance to their brand.</li>
               <li>Implemented smart queue feature so users are notified when to approach a branch, cutting lines on-premises by 60%.</li>
             </ul>
-            <p class="skill">.NET · C# · XAML · XAMARIN · ANDROID · IOS  · WPF · GIT · JENKINS · APPCENTER · REST · XML · YML · JSON · SQLITE</p>
+            <ul class="chips" aria-label="Skills"><li>.NET</li><li>C#</li><li>XAML</li><li>Xamarin</li><li>Android</li><li>iOS</li><li>WPF</li><li>Git</li><li>Jenkins</li><li>App Center</li><li>REST</li><li>XML</li><li>YAML</li><li>JSON</li><li>SQLite</li></ul>
           </div>
-        </div>
+        </article>
 
-        <hr class="project-separator">
       </div>
-    </main>
-    <footer>
-      <div class="footer-content">
-        <div>
-          <p>&copy; 2026</p>
-        </div>
+    </section>
+  </main>
 
-        <div class="social-icons">
-          <a href="https://github.com/jorgedevs" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
-          <a href="https://linkedin.com/in/jorgedevs" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-          <a href="https://youtube.com/@jorgedevs" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
-          <a href="https://www.instagram.com/jorgedevs/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-          <a href="https://www.hackster.io/jorgedevs" target="_blank" rel="noopener noreferrer" aria-label="Hackster"><i class="fas fa-microchip"></i></a>
-          <a href="https://unsplash.com/@jorgedevs" target="_blank" rel="noopener noreferrer" aria-label="Unsplash"><i class="fas fa-camera"></i></a>
-          <a href="mailto:ramirez.jorgea@outlook.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
-        </div>
-      </div>
-    </footer>
-  </div>
-
-  <script src="assets/js/theme-toggle.js"></script>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© 2026 Jorge Ramirez · jorgedevs</span>
+      <nav class="footer-links" aria-label="Elsewhere">
+        <a href="https://github.com/jorgedevs" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com/in/jorgedevs" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://youtube.com/@jorgedevs" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a href="https://www.instagram.com/jorgedevs/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.hackster.io/jorgedevs" target="_blank" rel="noopener noreferrer">Hackster</a>
+        <a href="https://unsplash.com/@jorgedevs" target="_blank" rel="noopener noreferrer">Unsplash</a>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>
