@@ -183,6 +183,9 @@ p { margin: 0; }
 .footer-links { display: flex; flex-wrap: wrap; gap: 8px 22px; }
 .footer-links a { color: var(--muted); }
 .footer-links a:hover { color: var(--text); }
+.footer-legal { flex-basis: 100%; margin: 0; font-size: 12px; line-height: 1.5; color: var(--muted); opacity: .75; }
+.footer-legal a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.footer-legal a:hover { color: var(--text); }
 
 /* Inner pages */
 .page-head { padding-top: 88px; padding-bottom: 56px; display: flex; flex-direction: column; gap: 18px; }
