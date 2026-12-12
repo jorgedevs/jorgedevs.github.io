@@ -154,6 +154,7 @@ p { margin: 0; }
   border-radius: 16px;
 }
 .app-glyph.round { border-radius: 50%; }
+.app-icon { flex: none; width: 56px; height: 56px; border-radius: 14px; box-shadow: 0 0 0 1px var(--line); }
 .app-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
 .badge {
   font-size: 12px; font-weight: 600; line-height: 1; white-space: nowrap;
