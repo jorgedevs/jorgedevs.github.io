@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Privacy policy for the jorgedevs apps: the Android app HomeLife, and the Wear OS apps Hourcast, Circles, Capsule, SkyTurn: Astronomy Face and SkyTurn: Star Map." />
+  <meta name="description" content="Privacy policy for the jorgedevs apps: the Android app HomeLife, and the Wear OS apps Hourcast, Circles, Capsule, SkyTurn: Astronomy Face, Luxnox, SkyTurn: Star Map and jorgedevs Companion." />
   <meta name="theme-color" content="#0b1226" />
   <title>Jorge Ramirez | jorgedevs Privacy Policy</title>
   <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
@@ -39,8 +39,8 @@
     <section class="wrap page-head">
       <p class="eyebrow">jorgedevs Privacy Policy</p>
       <h1>jorgedevs apps keep your data on your device</h1>
-      <p class="lead">The apps collect nothing, share nothing and send nothing anywhere on their own. This policy covers the HomeLife phone app, the four jorgedevs watch faces and the SkyTurn: Star Map app on Google Play.</p>
-      <p class="muted" style="font-size: 15px">Effective 6 December 2026 · Last updated 9 December 2026</p>
+      <p class="lead">The apps collect nothing and share nothing, and nothing from them reaches me. This policy covers the HomeLife phone app, the five jorgedevs watch faces, the SkyTurn: Star Map app and jorgedevs Companion on Google Play.</p>
+      <p class="muted" style="font-size: 15px">Effective 6 December 2026 · Last updated 15 December 2026</p>
     </section>
 
     <div class="wrap page-body">
@@ -50,10 +50,11 @@
           <p>These apps, published on Google Play by jorgedevs (Jorge Ramirez):</p>
           <ul>
             <li><a href="#homelife"><strong>HomeLife</strong></a>, a family sick log for Android phones.</li>
-            <li><a href="#hourcast"><strong>Hourcast</strong></a>, <a href="#circles"><strong>Circles</strong></a>, <a href="#capsule"><strong>Capsule</strong></a> and <a href="#skyturn-face"><strong>SkyTurn: Astronomy Face</strong></a>, which are watch faces.</li>
+            <li><a href="#hourcast"><strong>Hourcast</strong></a>, <a href="#circles"><strong>Circles</strong></a>, <a href="#capsule"><strong>Capsule</strong></a>, <a href="#skyturn-face"><strong>SkyTurn: Astronomy Face</strong></a> and <a href="#luxnox"><strong>Luxnox</strong></a>, which are watch faces.</li>
             <li><a href="#skyturn-star-map"><strong>SkyTurn: Star Map</strong></a>, a star finder app for Wear OS.</li>
+            <li><a href="#companion"><strong>jorgedevs Companion</strong></a>, a free app for your watch and phone that adds complications to watch faces.</li>
           </ul>
-          <p>The four watch faces are built with Google's Watch Face Format. They contain no code, request no permissions and cannot store or send anything. HomeLife asks only for notifications, and SkyTurn: Star Map only for approximate location.</p>
+          <p>The five watch faces are built with Google's Watch Face Format. They contain no code, request no permissions and cannot store or send anything. HomeLife asks only for notifications, and SkyTurn: Star Map only for approximate location. jorgedevs Companion asks for approximate location on the watch and notifications on the phone.</p>
         </section>
 
         <section id="homelife">
@@ -96,12 +97,30 @@
           <p><strong>Where it goes:</strong> shown on screen only. The face doesn't use your location, requests no permissions and has no way to store or send anything.</p>
         </section>
 
+        <section id="luxnox">
+          <h2>Luxnox (watch face)</h2>
+          <p class="small">Package: <code>com.wristline.watch.face.luxnox</code></p>
+          <p><strong>Uses:</strong> the time and date, the current moon phase, and the complications you choose, which other apps on your watch provide. Sunrise and sunset times come from <a href="#companion">jorgedevs Companion</a>, if you install it.</p>
+          <p><strong>Where it goes:</strong> shown on screen only. The face never sees your location, requests no permissions and has no way to store or send anything.</p>
+        </section>
+
         <section id="skyturn-star-map">
           <h2>SkyTurn: Star Map (app)</h2>
           <p class="small">Package: <code>com.wristline.universal.app.skyturn</code></p>
           <p><strong>Uses:</strong> your approximate location, if you allow it, and the watch's motion and compass sensors, to show the sky above you in the direction you're facing.</p>
           <p><strong>Where it goes:</strong> used in memory to draw the sky, then discarded. It is never saved or sent anywhere. The app has no internet permission, so it cannot send anything off the watch.</p>
           <p><strong>Location is approximate and optional.</strong> The app asks for approximate (coarse) location only, never precise location. If you decline, it still works: it estimates your position from your time zone and shows "≈" next to the zoom level. You can change the permission at any time in your watch's settings.</p>
+        </section>
+
+        <section id="companion">
+          <h2>jorgedevs Companion (watch and phone app)</h2>
+          <p class="small">Package: <code>com.wristline.universal.app.companion</code></p>
+          <p><strong>Uses:</strong> your watch's approximate location, if you allow it, to work out sunrise, sunset, moonrise and moonset; and your phone's battery level and whether it's plugged in, to show them on your watch.</p>
+          <p><strong>Where your location goes:</strong> it is rounded to about 10 km and saved in the app's private storage on your watch, so the times keep working between updates. Only the latest one is kept. It is never sent to your phone, to me or to anyone else. Watch faces that show these complications receive the times, not your location.</p>
+          <p><strong>Between your phone and watch:</strong> the two apps send each other the battery level and the request to ring or stop ringing. These messages travel through Google's Wear OS connection between your own devices. The watch keeps only the latest battery reading.</p>
+          <p><strong>Permissions.</strong> Approximate location on the watch is optional: if you decline, times are estimated from your time zone. Notifications on the phone are what make it ring when you use Find my phone. The app never asks for precise location.</p>
+          <p><strong>Backups.</strong> If Android backup is turned on, your device may include the app's saved data in its backup to your Google account, like other apps' data. That backup is handled by Google and controlled in your device's settings.</p>
+          <p><strong>Deleting your data.</strong> Clear the app's storage or uninstall it to remove the saved location and battery reading.</p>
         </section>
 
         <section>
@@ -111,7 +130,7 @@
 
         <section>
           <h2>Purchases</h2>
-          <p>HomeLife is free, and the watch apps are paid. Google Play handles every purchase. Your payment details go to Google, never to me. Google Play gives developers limited order information, such as the order number, which app was bought, the price and the country, and I use it only to handle refunds and keep tax records.</p>
+          <p>HomeLife and jorgedevs Companion are free, and the other watch apps are paid. Google Play handles every purchase. Your payment details go to Google, never to me. Google Play gives developers limited order information, such as the order number, which app was bought, the price and the country, and I use it only to handle refunds and keep tax records.</p>
         </section>
 
         <section>
