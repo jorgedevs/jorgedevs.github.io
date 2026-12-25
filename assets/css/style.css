@@ -144,8 +144,10 @@ p { margin: 0; }
 .feature-body .link { font-weight: 600; }
 
 /* Apps */
-.apps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr)); gap: 16px; }
+.apps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 16px; }
 .app { display: flex; flex-direction: column; gap: 12px; border-radius: var(--radius-lg); }
+a.app { color: var(--text); transition: border-color .15s, transform .15s; }
+a.app:hover { border-color: var(--accent); transform: translateY(-2px); }
 .app h3 { font: 600 17px/1.3 var(--font-body); }
 .app p { font-size: 14px; color: var(--muted); }
 .app-icon { flex: none; width: 56px; height: 56px; border-radius: 14px; box-shadow: 0 0 0 1px var(--line); }
@@ -158,6 +160,36 @@ p { margin: 0; }
   color: var(--accent); background: rgba(88, 166, 255, 0.12);
   border: 1px solid rgba(88, 166, 255, 0.35); border-radius: 999px; padding: 5px 9px;
 }
+
+/* App pages */
+.app-hero { padding-top: 72px; padding-bottom: 88px; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); align-items: center; gap: 48px 64px; }
+.app-intro { display: flex; flex-direction: column; gap: 24px; }
+.app-title { display: flex; align-items: center; gap: 20px; }
+.app-title .app-icon { width: 72px; height: 72px; border-radius: 18px; }
+.app-title h1 { font-size: clamp(38px, 5vw, 60px); line-height: 1.05; letter-spacing: -1.5px; }
+.app-shots { position: relative; aspect-ratio: 1; width: 100%; max-width: 500px; justify-self: center; }
+.app-shots img { position: absolute; border-radius: 50%; }
+.app-shots img:nth-child(1) { left: 0; top: 0; width: 76%; }
+.app-shots img:nth-child(2) { right: 0; bottom: 0; width: 46%; box-shadow: 0 0 0 8px var(--bg); }
+.app-shots img:nth-child(3) { left: 10%; bottom: 0; width: 34%; box-shadow: 0 0 0 8px var(--bg); }
+.app-about { padding-bottom: 112px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px 64px; }
+.app-cards { display: flex; flex-direction: column; gap: 16px; }
+.app-cards h2 { font-size: 24px; margin-bottom: 10px; }
+.app-cards p { color: var(--muted); }
+.ticks { margin: 0 0 24px; padding: 0; list-style: none; }
+.ticks li { position: relative; padding: 8px 0 8px 30px; color: #c4cde6; }
+.ticks li::before { content: ""; position: absolute; left: 4px; top: 15px; width: 12px; height: 6px; border: solid var(--accent); border-width: 0 0 2px 2px; transform: rotate(-45deg); }
+.app-test { display: flex; flex-direction: column; gap: 32px; }
+.app-test-head { display: flex; flex-direction: column; gap: 16px; }
+.app-test > .muted { max-width: 760px; }
+.steps { counter-reset: step; margin: 0; padding: 0; list-style: none; max-width: 760px; }
+.steps li { counter-increment: step; display: flex; gap: 18px; padding: 18px 0; border-top: 1px solid var(--line); color: #c4cde6; }
+.steps li::before { content: counter(step); flex: none; width: 32px; height: 32px; border-radius: 50%; background: var(--brand); color: #fff; font: 700 16px/32px var(--font-head); text-align: center; }
+.steps li span { min-width: 0; overflow-wrap: anywhere; }
+.steps strong { color: var(--text); }
+#test { scroll-margin-top: 64px; }
+
+.badge-open, .chips .chip-open { color: #6fe6b6; background: rgba(111, 230, 182, 0.12); border-color: rgba(111, 230, 182, 0.4); }
 
 /* Home: experience summary */
 .exp-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 16px; }
@@ -249,7 +281,12 @@ p { margin: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .btn, .feature-media img { transition: none; }
+  .btn, a.app, .feature-media img { transition: none; }
+}
+
+@media (max-width: 860px) {
+  .app-hero, .app-about { grid-template-columns: minmax(0, 1fr); }
+  .app-shots { max-width: 380px; }
 }
 
 /* Phones */
@@ -259,6 +296,11 @@ p { margin: 0; }
   .hero { padding-top: 64px; padding-bottom: 80px; }
   .hero h1 { letter-spacing: -1.5px; }
   .page-head { padding-top: 56px; padding-bottom: 40px; }
+  .app-hero { padding-top: 32px; padding-bottom: 64px; }
+  .app-about { padding-bottom: 80px; }
+  .app-title { gap: 16px; }
+  .app-title .app-icon { width: 56px; height: 56px; border-radius: 14px; }
+  .app-title h1 { font-size: 34px; letter-spacing: -1px; }
   .features { gap: 56px; }
   .feature-body h3 { font-size: 28px; }
   .job { flex-direction: column; gap: 14px; }
